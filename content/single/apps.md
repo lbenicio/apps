@@ -23,7 +23,7 @@ description: "macOS apps crafted for performance and simplicity"
 <div class="app-grid">
 
 <div class="app-card">
-  <img src="/apps/icons/tubekit.png" alt="TubeKit" class="app-icon" />
+  <img src="/static/apps/icons/tubekit.png" alt="TubeKit" class="app-icon" />
   <h3 class="app-name">TubeKit</h3>
   <span class="platform-tag">macOS</span><span class="platform-tag">Safari Extension</span>
   <p class="app-desc">
@@ -33,7 +33,7 @@ description: "macOS apps crafted for performance and simplicity"
 </div>
 
 <div class="app-card">
-  <img src="/apps/icons/clustrk8s.png" alt="ClustrK8s" class="app-icon" />
+  <img src="/static/apps/icons/clustrk8s.png" alt="ClustrK8s" class="app-icon" />
   <h3 class="app-name">ClustrK8s</h3>
   <span class="platform-tag">macOS</span>
   <p class="app-desc">
@@ -43,7 +43,7 @@ description: "macOS apps crafted for performance and simplicity"
 </div>
 
 <div class="app-card">
-  <img src="/apps/icons/overseerdash.png" alt="OverseerDash" class="app-icon" />
+  <img src="/static/apps/icons/overseerdash.png" alt="OverseerDash" class="app-icon" />
   <h3 class="app-name">OverseerDash</h3>
   <span class="platform-tag">macOS</span>
   <p class="app-desc">
@@ -53,7 +53,7 @@ description: "macOS apps crafted for performance and simplicity"
 </div>
 
 <div class="app-card">
-  <img src="/apps/icons/harbordb.png" alt="HarborDB" class="app-icon" />
+  <img src="/static/apps/icons/harbordb.png" alt="HarborDB" class="app-icon" />
   <h3 class="app-name">HarborDB</h3>
   <span class="platform-tag">macOS</span>
   <p class="app-desc">
